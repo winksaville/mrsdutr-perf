@@ -1,7 +1,7 @@
 use std::hint::black_box;
 
 pub fn technique_a() {
-    let mut sum = 0;
+    let mut sum: i64 = 0;
     for i in 0..1_000_000 {
         sum += i;
     }
