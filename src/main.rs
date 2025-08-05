@@ -27,7 +27,7 @@ fn main() {
     let diff = ((avg_a - avg_b) / avg_b * 100.0).abs();
 
     println!("Manual timing:");
-    println!("Technique A avg: {:.2} ns", avg_a);
-    println!("Technique B avg: {:.2} ns", avg_b);
-    println!("Difference: {:.2}%", diff);
+    println!("Technique A avg: {avg_a:.2} ns");
+    println!("Technique B avg: {avg_b:.2} ns");
+    println!("Difference: {diff:.2}%");
 }
